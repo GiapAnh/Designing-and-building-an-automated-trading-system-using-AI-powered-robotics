@@ -1,11 +1,12 @@
 Indoor Autonomous Delivery Robot Using AI
 
-1. Introduction
+1. **Introduction**
 
 This project focuses on designing and developing an indoor autonomous delivery robot using artificial intelligence and embedded systems.
 The robot integrates ultrasonic sensors, wheel encoders, an IMU sensor and a camera to support motion control, obstacle detection and AI-based command processing.
 
-2. Features
+2. **Features**
+
 Differential/multi-wheel motor control.
 Obstacle detection and avoidance using HC-SR04.
 Wheel encoder feedback and PID speed control.
@@ -13,9 +14,9 @@ Camera image acquisition using ESP32-CAM.
 Wireless communication between the robot and Python server.
 AI-based command processing.
 
-3. Hardware Components
+3. **Hardware Components**
 |Component|Description|
-|**STM32F407VGT6**|Main microcontroller|
+|STM32F407VGT6|Main microcontroller|
 |BTS7960|DC motor drivers|
 |DC Geared Motors with Encoders|Robot movement and feedback|
 |HC-SR04|Ultrasonic distance measurement|
@@ -24,6 +25,7 @@ AI-based command processing.
 |Li-ion Battery 12V|Main power supply|
 
 4. Software and Development Tools
+
 STM32CubeIDE
 C/C++
 Python
