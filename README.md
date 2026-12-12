@@ -23,7 +23,7 @@ AI-based command processing.
 3. **Hardware Components**
 
 |Component|Description|
-|:---||:---|
+|:---|:---|
 |STM32F407VGT6|Main microcontroller|
 |BTS7960|DC motor drivers|
 |DC Geared Motors with Encoders|Robot movement and feedback|
@@ -35,11 +35,17 @@ AI-based command processing.
 4. **Software and Development Tools**
 
 STM32CubeIDE
+
 C/C++
+
 Python
+
 Arduino IDE
+
 Altium Designer
+
 TCP/IP Communication
+
 OpenAI API
 
 5. **System Architecture**
@@ -47,13 +53,17 @@ OpenAI API
 The system consists of three main parts:
 
 Embedded Controller: STM32F407VGT6 controls motors and receives sensor data.
+
 Camera Module: ESP32-CAM captures and transmits images through Wi-Fi.
+
 AI Server: Python processes received information and supports AI-based command handling.
 
 6. **Repository Structure**
 
 CodeRobotAI/: STM32 firmware source code, Camera module source code, Python server and AI processing.
+
 Shematic/: Schematic, PCB and component list.
+
 Media/: Project images and demonstration videos.
 
 7. **Demonstration**
@@ -68,7 +78,10 @@ This project is currently a prototype tested in a controlled indoor environment.
 9. **Future Development**
 
 Implement SLAM for indoor mapping and localization.
+
 Develop autonomous path planning and navigation.
+
 Improve obstacle recognition and avoidance.
+
 Optimize AI processing and onboard computing.
 
