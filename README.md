@@ -13,14 +13,14 @@ Wireless communication between the robot and Python server.
 AI-based command processing.
 
 3. Hardware Components
-Component|Description
-STM32F407VGT6|Main microcontroller
-BTS7960|DC motor drivers
-DC Geared Motors with Encoders|Robot movement and feedback
-HC-SR04|Ultrasonic distance measurement
-MPU6050|Motion and orientation sensing
-ESP32-CAM|Image acquisition and transmission
-Li-ion Battery 12V|Main power supply
+|Component|Description|
+|STM32F407VGT6|Main microcontroller|
+|BTS7960|DC motor drivers|
+|DC Geared Motors with Encoders|Robot movement and feedback|
+|HC-SR04|Ultrasonic distance measurement|
+|MPU6050|Motion and orientation sensing|
+|ESP32-CAM|Image acquisition and transmission|
+|Li-ion Battery 12V|Main power supply|
 
 4. Software and Development Tools
 STM32CubeIDE
